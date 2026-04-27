@@ -1,4 +1,7 @@
-repositories.mavenCentral()
+repositories {
+    google()
+    mavenCentral()
+}
 
 plugins {
     kotlin("multiplatform")
@@ -14,8 +17,7 @@ kotlin {
     sourceSets {
         val jsMain by getting {
             dependencies {
-                implementation(compose.html.core)
-                implementation(compose.runtime)
+                implementation(compose.foundation)
             }
         }
     }
